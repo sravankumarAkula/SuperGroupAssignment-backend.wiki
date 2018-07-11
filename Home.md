@@ -1,6 +1,10 @@
 Welcome to the SuperGroupAssignment wiki!
 
 ***
+**Tests**
+![](https://image.ibb.co/nd79Bo/tests.png)
+
+***
 
 **1. Login using admin and pass**
 ![](https://image.ibb.co/ehHynT/1.png)
